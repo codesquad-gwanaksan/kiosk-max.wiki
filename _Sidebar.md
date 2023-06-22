@@ -7,6 +7,6 @@
 - [[ 브랜치 전략 | 브랜치 전략 ]]
 
 ## 🔥 Trouble Shooting
-- [[ Infra | Test ]]
+- [[ Infra | Infra ]]
 
 ## 📝 기록들
