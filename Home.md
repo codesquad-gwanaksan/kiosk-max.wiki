@@ -46,4 +46,4 @@
 ## 백로그
 
 - [구글 문서](https://docs.google.com/spreadsheets/d/14ke9cm0dNjg00RtIwptMtTaWrpjNp-m25ps_Oj45x9I/edit#gid=0)
-  - 기획의 스토리 보드입니다.
+  - 기획을 스토리 보드로 나타냈습니다.
