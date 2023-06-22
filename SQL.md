@@ -87,6 +87,8 @@ CREATE TABLE `order_log`
 );
 ```
 
+- `AUTO_INCREMENT`를 위해 기존 쿼리를 재구성하였음
+
 <br>
 
 ### 데이터 `INSERT` 쿼리
@@ -178,3 +180,6 @@ INSERT INTO product (category_id, product_name, product_price, product_image, pr
                      product_has_ice, product_has_large, product_has_small)
 VALUES (5, '레몬 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/LemonSparkling.jpg', 0, 0, 1, 1, 1);
 ```
+
+- 각각의 카테고리를 수정하고, 그 카테고리에 맞는 메뉴를 삽입
+- 데이터를 한 번만 넣고 메뉴와 카테고리를 수정하지 않으면 더 쓸 일이 없는 쿼리
