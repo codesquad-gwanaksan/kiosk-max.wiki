@@ -8,5 +8,8 @@
 
 ## 🔥 Trouble Shooting
 - [[ Infra | Infra ]]
+- [[ React | React ]]
+- [[ SpringBoot | SpringBoot ]]
+- [[ SQL | SQL ]]
 
 ## 📝 기록들
