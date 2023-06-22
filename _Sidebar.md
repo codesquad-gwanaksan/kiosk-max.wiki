@@ -11,6 +11,7 @@
 - [[ SQL | SQL ]]
 - [[ React | React ]]
 - [[ SpringBoot | SpringBoot ]]
+- [[ Git ]]
 
 ## 📝 기록
 
