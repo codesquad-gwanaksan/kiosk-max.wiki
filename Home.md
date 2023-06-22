@@ -40,3 +40,9 @@
 ### 결제
 
 - 사용자는 결제할 때 카드 결제 또는 현금 결제를 할 수 있습니다.
+
+<br>
+
+## 백로그
+
+- [구글 문서](https://docs.google.com/spreadsheets/d/14ke9cm0dNjg00RtIwptMtTaWrpjNp-m25ps_Oj45x9I/edit#gid=0)
