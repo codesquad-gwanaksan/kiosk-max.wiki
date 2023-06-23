@@ -13,7 +13,7 @@
 |                                     [**litae**](https://github.com/qkdflrgs)                                      | [**조이**](https://github.com/youzysu)                                                                            |                                     [**Jinny**](https://github.com/jinny-l)                                     |                                     [**Sully**](https://github.com/won4885)                                     |                                      [**TOMMY**](https://github.com/HyowonSin)                                      |                                         [**네모네모**](https://github.com/yonghwankim-dev)                                          |
 
 - `litae`:
-- `Zoey`:
+- `조이`:
 - `Jinny`:
 - `Suuly`:
 - `Tommy`:
