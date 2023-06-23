@@ -12,12 +12,14 @@
 | <a href="https://github.com/qkdflrgs"><img src = "https://avatars.githubusercontent.com/qkdflrgs" width="120px;"> | <a href="https://github.com/youzysu"><img src = "https://avatars.githubusercontent.com/youzysu" width="120px;"> | <a href="https://github.com/jinny-l"><img src = "https://avatars.githubusercontent.com/jinny-l" width="120px;"> | <a href="https://github.com/won4885"><img src = "https://avatars.githubusercontent.com/won4885" width="120px;"> | <a href="https://github.com/HyowonSin"><img src = "https://avatars.githubusercontent.com/HyowonSin" width="120px;"> | <a href="https://github.com/yonghwankim-dev"><img src = "https://avatars.githubusercontent.com/yonghwankim-dev" width="120px;"> |                                         |                                         |
 |                                     [**litae**](https://github.com/qkdflrgs)                                      | [**조이**](https://github.com/youzysu)                                                                            |                                     [**Jinny**](https://github.com/jinny-l)                                     |                                     [**Sully**](https://github.com/won4885)                                     |                                      [**TOMMY**](https://github.com/HyowonSin)                                      |                                         [**네모네모**](https://github.com/yonghwankim-dev)                                          |
 
-- `litae`:
-- `조이`:
-- `Jinny`:
-- `Sully`: 작은 일이라도 배포에 도움될 수 있는 일을 해보기 
-- `TOMMY`:
-- `네모네모`:
+- 팀원이 보는 `litae`는?:
+  - 
+  - 
+- 팀원이 보는 `조이`는?:
+- 팀원이 보는 `Jinny`는?:
+- 팀원이 보는 `Sully`는?: 작은 일이라도 배포에 도움될 수 있는 일을 해보기 
+- 팀원이 보는 `TOMMY`는?:
+- 팀원이 보는 `네모네모`는:
 
 
 <br/>
