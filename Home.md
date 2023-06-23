@@ -12,14 +12,12 @@
 | <a href="https://github.com/qkdflrgs"><img src = "https://avatars.githubusercontent.com/qkdflrgs" width="120px;"> | <a href="https://github.com/youzysu"><img src = "https://avatars.githubusercontent.com/youzysu" width="120px;"> | <a href="https://github.com/jinny-l"><img src = "https://avatars.githubusercontent.com/jinny-l" width="120px;"> | <a href="https://github.com/won4885"><img src = "https://avatars.githubusercontent.com/won4885" width="120px;"> | <a href="https://github.com/HyowonSin"><img src = "https://avatars.githubusercontent.com/HyowonSin" width="120px;"> | <a href="https://github.com/yonghwankim-dev"><img src = "https://avatars.githubusercontent.com/yonghwankim-dev" width="120px;"> |                                         |                                         |
 |                                     [**litae**](https://github.com/qkdflrgs)                                      | [**조이**](https://github.com/youzysu)                                                                            |                                     [**Jinny**](https://github.com/jinny-l)                                     |                                     [**Sully**](https://github.com/won4885)                                     |                                      [**TOMMY**](https://github.com/HyowonSin)                                      |                                         [**네모네모**](https://github.com/yonghwankim-dev)                                          |
 
-- 팀원이 보는 `litae`는?:
-  - 
-  - 
-- 팀원이 보는 `조이`는?:
-- 팀원이 보는 `Jinny`는?:
-- 팀원이 보는 `Sully`는?: 작은 일이라도 배포에 도움될 수 있는 일을 해보기 
-- 팀원이 보는 `TOMMY`는?:
-- 팀원이 보는 `네모네모`는:
+- 팀원이 보는 `litae`는?: 🥳 성실왕이자 대화를 잘 이끄는 분위기 메이커!
+- 팀원이 보는 `조이`는?: 🔥 피드백을 잘 수용하고 매사 열심히 하는 재밋는 개발자!
+- 팀원이 보는 `Jinny`는?: 👀 어려울 때 이끌어주는 시야가 넓은 리더같은 개발자!
+- 팀원이 보는 `Sully`는?: 👶🏻 개발 도구에 관심이 많고 다양한 학습 욕심이 많은 개발자!
+- 팀원이 보는 `TOMMY`는?: 😎 성능에 관심이 많고 남들이 생각지 못한 디테일을 생각해 내는 분위기 메이커!
+- 팀원이 보는 `네모네모`는: 🌳 명실상부 백엔드 네모쌤이자 어려움이 있을 때 기댈 수 있는 해결사!
 
 
 <br/>
