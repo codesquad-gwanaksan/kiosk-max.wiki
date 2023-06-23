@@ -15,8 +15,8 @@
 - `litae`:
 - `조이`:
 - `Jinny`:
-- `Suuly`:
-- `Tommy`:
+- `Sully`:
+- `TOMMY`:
 - `네모네모`:
 
 
