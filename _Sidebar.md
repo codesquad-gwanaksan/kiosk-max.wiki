@@ -16,7 +16,7 @@
 
 ## 💾 DB
 - [[ Scheme | Scheme ]]
-- [[ Insert 쿼리 | Insert 쿼리 ]]
+- [[ INSERT 쿼리 | INSERT 쿼리 ]]
 
 ## 📝 기록
 
