@@ -14,5 +14,9 @@
 - [[ Git ]]
 - [[ API ]]
 
+## 💾 DB
+- [[ Scheme | Scheme ]]
+- [[ Insert 쿼리 | Insert 쿼리 ]]
+
 ## 📝 기록
 
