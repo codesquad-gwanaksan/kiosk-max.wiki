@@ -1,4 +1,4 @@
-category, product
+## category, product
 
 ```sql
 INSERT INTO category (category_name) VALUES ('COFFEE');
@@ -88,93 +88,7 @@ INSERT INTO product (category_id, product_name, product_price, product_img_url, 
 VALUES (5, '레몬 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/LemonSparkling.jpg', 0, 0, 1, 1, 1);
 ```
 
-```sql
-INSERT INTO category (category_name) VALUES ('COFFEE');
-INSERT INTO category (category_name) VALUES ('LATTE');
-INSERT INTO category (category_name) VALUES ('TEA');
-INSERT INTO category (category_name) VALUES ('JUICE');
-INSERT INTO category (category_name) VALUES ('SPARKLING');
-
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (1, '아메리카노', 4900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/COFFE/Americano.jpg', 1, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (1, '카라멜 마키아또', 5100, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/COFFE/CaramelMacchiato.jpg', 0, 1, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (1, '롱블랙', 5300, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/COFFE/LongBack.jpg', 0, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (1, '프렌치 아메리카노', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/COFFE/FrenchAmericano.jpg', 0, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (1, '콜드브루', 5700, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/COFFE/ColdBrew.jpg', 0, 0, 1, 1, 0);
-
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (2, '카페 라떼', 4500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/LATTE/CafeLatte.jpg', 1, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (2, '초콜릿 라떼', 5000, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/LATTE/ChocolateLatte.jpg', 0, 0, 1, 1, 0);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (2, '더 그린 쑥 크림 라떼', 5000, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/LATTE/TheGreenMugwortCreamLatte.jpg', 0, 1, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (2, '라벤더 카페 브레베', 5000, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/LATTE/LavenderCafeBrevet.png', 0, 1, 0, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (2, '바닐라 빈 라떼', 5000, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/LATTE/VanillaBeanLatte.jpg', 0, 1, 1, 1, 1);
-
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (3, '민트 블렌드 티', 3500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/TEA/MintBlendTea.jpg', 1, 1, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (3, '블루밍 프루트 유스베리 티', 3500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/TEA/BloomingFruitYouthberryTea.jpg', 0, 1, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (3, '아이스 민트 블렌드 티', 3500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/TEA/IceMintBlendTea.jpg', 0, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (3, '아이스 얼 그레이 티', 3500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/TEA/IceEarlGrayTea.jpg', 0, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (3, '아이스 유스베리 티', 3500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/TEA/IceYouthVerity.jpg', 0, 0, 1, 1, 1);
-
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (4, '딸기 주스', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/JUICE/StrawberryJuice.jpg', 1, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (4, '필 더 그린', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/JUICE/FeelTheGreen.jpg', 0, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (4, '필 더 레드', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/JUICE/FeelTheRed.jpg', 0, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (4, '필 더 옐로우', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/JUICE/FeelTheYellow.jpg', 0, 0, 1, 0, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (4, '망고 주스', 5500, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/JUICE/MangoJuice.jpg', 0, 0, 1, 0, 1);
-
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (5, '사과 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/AppleSparkling.jpg', 1, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (5, '오렌지 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/OrangeSparkling.jpg', 0, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (5, '선셋 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/SunsetSparkling.jpg', 0, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (5, '피치 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/PeachSparkling.jpg', 0, 0, 1, 1, 1);
-INSERT INTO product (category_id, product_name, product_price, product_img_url, product_is_best, product_has_hot,
-                     product_has_ice, product_has_large, product_has_small)
-VALUES (5, '레몬 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/LemonSparkling.jpg', 0, 0, 1, 1, 1);
-```
+## orders, order_product, payment
 
 ```sql
 # 기능 구현 후 추가 예정
@@ -189,11 +103,38 @@ values (1, 1, '아메리카노', 1, 'small', 'ice');
 
 INSERT INTO payment (order_id, payment_total_price, payment_received_price, payment_remained_price, payment_method)
 VALUES (1, '10000', '10000', '0', 'CASH');
-
 ```
 
+## OrderLog 테스트
 
 ```sql
+# 주문
+INSERT INTO orders (order_id, order_number, order_datetime) VALUES (1, 1, '2023-06-28 08:00:00');
 
+# 주문에 대한 주문상품들
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 1, '아메리카노', 1, 'small', 'ice');
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 2, '카라멜 마키아또', 2, 'small', 'hot');
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 3, '롱블랙', 3, 'small', 'ice');
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 4, '프렌치 아메리카노', 4, 'small', 'ice');
 
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 6, '카페 라떼', 1, 'small', 'ice');
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 7, '초콜릿 라떼', 1, 'large', 'ice');
+
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 11, '민트 블렌드 티', 1, 'large', 'hot');
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 12, '블루밍 프루트 유스베리 티', 2, 'small', 'hot');
+
+INSERT INTO order_product (order_id, product_id, order_product_name, order_product_amount, order_product_size, order_product_temperature)
+values (1, 16, '딸기 주스', 1, 'small', 'ice');
+
+# 결제
+INSERT INTO payment(payment_id, order_id, payment_method, payment_total_price, payment_received_price, payment_remained_price) 
+ VALUES(1, 1, 'card', 10000, 10000, 0);
 ```
