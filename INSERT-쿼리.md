@@ -88,6 +88,8 @@ INSERT INTO product (category_id, product_name, product_price, product_img_url, 
 VALUES (5, '레몬 스파클링', 3900, 'https://codesquad-project.s3.ap-northeast-2.amazonaws.com/public/img/SPARKLING/LemonSparkling.jpg', 0, 0, 1, 1, 1);
 ```
 
+<br/>
+
 ## orders, order_product, payment
 
 ```sql
@@ -104,6 +106,8 @@ values (1, 1, '아메리카노', 1, 'small', 'ice');
 INSERT INTO payment (order_id, payment_total_price, payment_received_price, payment_remained_price, payment_method)
 VALUES (1, '10000', '10000', '0', 'CASH');
 ```
+
+<br/>
 
 ## OrderLog 테스트
 
