@@ -134,4 +134,49 @@ BigInteger1의 값이 32,145,535,361,361,525,377일때 BigInteger1.longValue() �
 ### References
 - [BigInteger longValue() Method in Java](https://www.geeksforgeeks.org/biginteger-longvalue-method-in-java/)
 
+## @Scheduled 애노테이션이 작동하지 않는 이슈
+### 상황
+- @Scheduled 애노테이션을 적용하였음에도 지정된 시간에 수행되지 않습니다.
 
+```
+@RequiredArgsConstructor
+@Service
+public class OrderLogService {
+    // ...
+
+    // 매일 0시에 실행하는 메서드
+    @Transactional
+    @Scheduled(cron = "0 0 0 * * *", zone = "Asia/Seoul")
+    public void dailyActions() {
+        // 주문 상품 테이블에서 상품별 판매량을 가져와서 일간 판매량 테이블에 저장
+        LocalDate date = ZonedDateTime.now().minusDays(1).toLocalDate();
+        List<OrderLog> orderLogList = orderProductRepository.findByDate(date);
+        orderLogRepository.saveAll(orderLogList);
+
+        // isBest 업데이트
+        List<Product> bestProducts = findHighestSalesAmountByCategory(orderLogList);
+        productRepository.updateBestProducts(bestProducts);
+    }
+}
+```
+
+### 원인
+- @Scheduled 애노테이션을 작동시키기 위해서는 @EnableScheduling을 스프링 부트 실행파일에 선언해야 합니다.
+
+### 해결
+- @SpringBootApplication이 있는 메인 클래스에 @EnableScheduling을 적용합니다.
+
+```java
+@SpringBootApplication
+@EnableScheduling
+public class KioskWebApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(KioskWebApplication.class, args);
+    }
+
+}
+```
+
+### References
+- [The @Scheduled Annotation in Spring](https://www.baeldung.com/spring-scheduled-tasks)
