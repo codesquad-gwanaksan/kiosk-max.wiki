@@ -1,9 +1,5 @@
-## 목차
-- [Jackson 라이브러리는 "is"를 제거함으로써 boolean 타입 필드를 변경합니다.](#jackson-라이브러리는-is를-제거함으로써-boolean-타입-필드를-변경합니다)
-- [BigInteger to Long 캐스팅 오류](#biginteger-to-long-캐스팅-오류)
-
 ## Jackson 라이브러리는 "is"를 제거함으로써 boolean 타입 필드를 변경합니다.
-### 문제배경
+### 상황
 서버에서 메뉴 정보를 응답시 Jackson 라이브러리는 객체를 json 데이터로 변환하여 클라이언트에게 응답합니다.
 
 그런데 객체의 필드 멤버 중 "isBest"라는 boolean 타입의 멤버가 있었고 json 데이터 응답 결과는 다음과 같았습니다.
@@ -16,7 +12,7 @@
 
 제 예상 결과는 필드 멤버명인 "isBest"인줄 알았으나 결과는 "best"가 나온 것이었습니다.
 
-### 문제원인
+### 원인
 Jackson은 json 데이터를 변환할때 객체의 getter를 통해서 접근하여 변환을 수행합니다.
 
 예를 들어 "getName()"과 같은 메소드가 있다면 json 데이터는 다음과 같이 응답합니다.
@@ -32,7 +28,7 @@ Jackson은 json 데이터를 변환할때 객체의 getter를 통해서 접근�
 
 따라서 "isBest"의 getter 메소드명이 "isBest()"이기 때문에 json 데이터 변환시 앞에 "is"를 제거한 "best"가 된것이었습니다.
 
-### 해결방법
+### 해결
 json 데이터 변환시 특정한 프로퍼티명을 명세해야 한다면 `@JsonProperty`를 사용할 수 있습니다.
 
 ```
@@ -43,7 +39,7 @@ public class MenuDto {
     ...
 ```
 
-### 문제해결결과
+### 결과
 ```json
 [
     {
@@ -107,10 +103,10 @@ public class MenuDto {
 org.springframework.dao.DataRetrievalFailureException: The generated key type is not supported. Unable to cast [java.math.BigInteger] to [java.lang.Long].
 ```
 
-### 문제원인
+### 원인
 에러의 내용은 BigInteger에서 Long 타입으로 캐스팅이 불가능하다는 내용이었습니다.
 
-### 해결방법
+### 해결
 BigInteger에서 Long 타입으로 변환하기 위해서 longValue() 메소드를 사용합니다.
 
 The java.math.BigInteger.longValue() converts this BigInteger to a long value. If the value return by this function is too big to fit into long value, then it will return only the low-order 64 bits.
